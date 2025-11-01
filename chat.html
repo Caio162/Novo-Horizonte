@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente - ONG Novo Horizonte</title>
+    
+    <link rel="icon" href="img\Logo\Novo horizonte.jpg" type="image/png">
+    <link rel="apple-touch-touch-icon" href="img\Logo\Novo horizonte.jpg">
+    
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="fonts\fontawesome-6.7.2-web\css\all.min.css">
+    
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-img">
+                    <img src="img\Logo\Novo horizonte.jpg" style="color: #ffdd59;"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>ONG NOVO HORIZONTE</h1>
+                    <p>Inclusão Socio Profissional</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Início</a></li>
+            <li><a href="projetos.html"><i class="fas fa-hands-helping"></i> Projetos</a></li>
+            <li><a href="sobre.html"><i class="fas fa-info-circle"></i> Sobre</a></li>
+            <li><a href="transparencia.html"><i class="fas fa-chart-line"></i> Transparência</a></li>
+            <li><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+            <li><a href="chat.html" class="active"><i class="fas fa-robot"></i> Converse com nossa IA</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <div id="chat-container">
+            <div class="chat-header">
+                <h1>Assistente Virtual - ONG Novo Horizonte</h1>
+            </div>
+            
+            <div id="messages">
+                <div class="message assistant-message">
+                    <div class="message-bubble">
+                        Olá! Sou o assistente virtual da ONG Novo Horizonte. Como posso ajudar você hoje?
+                    </div>
+                </div>
+            </div>
+            
+            <div id="input-area">
+                <input type="text" id="user-input" placeholder="Digite sua mensagem..." autocomplete="off">
+                <button id="send-button">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>ONG Novo Horizonte</h3>
+                <p>Promovendo inclusão socio profissional de refugiados e imigrantes em São Paulo desde 2025.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <div class="contato-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Av. Paulista, 1000 - São Paulo, SP</p>
+                </div>
+                <div class="contato-item">
+                    <i class="fas fa-phone"></i>
+                    <p>(11) 5555-1234</p>
+                </div>
+                <div class="contato-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>contato@novohorizonteong.org.br</p>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Horário de Atendimento</h3>
+                <p><strong>Segunda a Sexta:</strong> 9:00 - 18:00</p>
+                <p><strong>Sábado:</strong> 9:00 - 12:00</p>
+                <p><i class="fas fa-info-circle"></i> Atendimento jurídico com agendamento</p>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 ONG Novo Horizonte. Todos os direitos reservados. CNPJ: 00.000.000/0001-00</p>
+        </div>
+    </footer>
+
+    <script>
+        const API_URL = "http://localhost:5000/api/chat";
+        const API_KEY = "dF-8D8za_O61gLAP_IYOyM0imtWzExIaagg2M9hpBtw";
+        
+        let conversationHistory = [
+            {
+                role: "assistant", 
+                content: "Olá! Sou o assistente virtual da ONG Novo Horizonte. Como posso ajudar você hoje?"
+            }
+        ];
+        
+        const messagesContainer = document.getElementById('messages');
+        const userInput = document.getElementById('user-input');
+        const sendButton = document.getElementById('send-button');
+        
+        function addMessage(role, content, isError = false) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${isError ? 'error-message' : role + '-message'}`;
+            
+            const bubbleDiv = document.createElement('div');
+            bubbleDiv.className = 'message-bubble';
+            bubbleDiv.textContent = content;
+            
+            messageDiv.appendChild(bubbleDiv);
+            messagesContainer.appendChild(messageDiv);
+            
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            
+            if (!isError) {
+                conversationHistory.push({ role, content });
+            }
+        }
+        
+        function showTypingIndicator() {
+            const typingDiv = document.createElement('div');
+            typingDiv.id = 'typing-indicator';
+            typingDiv.className = 'typing-indicator';
+            
+            for (let i = 0; i < 3; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'typing-dot';
+                typingDiv.appendChild(dot);
+            }
+            
+            messagesContainer.appendChild(typingDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+        
+        function hideTypingIndicator() {
+            const typingIndicator = document.getElementById('typing-indicator');
+            if (typingIndicator) {
+                typingIndicator.remove();
+            }
+        }
+        
+        async function sendMessage() {
+            const message = userInput.value.trim();
+            if (!message) return;
+            
+            addMessage('user', message);
+            
+            userInput.value = '';
+            userInput.disabled = true;
+            sendButton.disabled = true;
+            
+            showTypingIndicator();
+            
+            try {
+                console.log("Enviando mensagem para:", API_URL);
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'x-api-key': API_KEY
+                    },
+                    body: JSON.stringify({ messages: conversationHistory })
+                });
+                
+                console.log("Resposta do servidor:", response.status, response.statusText);
+                
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    console.error("Erro na resposta:", errorText);
+                    throw new Error(`Erro ${response.status}: ${errorText}`);
+                }
+                
+                const data = await response.json();
+                console.log("Dados recebidos:", data);
+                
+                hideTypingIndicator();
+                
+                if (data.response) {
+                    addMessage('assistant', data.response);
+                } else {
+                    addMessage('assistant', 'Desculpe, não consegui processar sua solicitação.');
+                }
+            } catch (error) {
+                hideTypingIndicator();
+                
+                console.error("Erro completo:", error);
+                addMessage('assistant', `Erro de conexão: ${error.message}. Verifique se o servidor está rodando.`, true);
+            } finally {
+                userInput.disabled = false;
+                sendButton.disabled = false;
+                userInput.focus();
+            }
+        }
+        
+        sendButton.addEventListener('click', sendMessage);
+        
+        userInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+        
+        window.addEventListener('load', () => {
+            userInput.focus();
+            
+            fetch('http://localhost:5000/health')
+                .then(response => response.json())
+                .then(data => console.log("Conexão com servidor:", data))
+                .catch(error => console.error("Erro ao conectar com servidor:", error));
+        });
+    </script>
+</body>
+</html>

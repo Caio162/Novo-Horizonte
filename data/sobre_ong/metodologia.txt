@@ -1,0 +1,9 @@
+Metodologia
+
+Abordagem mista (quantitativa e qualitativa):
+- Quantitativa: métricas extraídas do MySQL (cadastros, taxas de conclusão, empregabilidade), surveys online e relatórios trimestrais.
+- Qualitativa: entrevistas semiestruturadas, grupos focais e observação participante.
+Instrumentos:
+- Questionários após cada módulo.
+- Logs de uso da plataforma (tempo de acesso, módulos completados).
+- Entrevistas e análises trimestrais.

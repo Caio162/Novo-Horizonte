@@ -1,0 +1,135 @@
+Como Navegar no Site da ONG Novo Horizonte
+
+O site da ONG Novo Horizonte foi desenvolvido para facilitar o acesso às informações e serviços oferecidos. Abaixo está um guia completo de navegação:
+
+Estrutura do Site:
+
+1. Aba "Início"
+   - Página principal do site
+   - Visão geral da missão e valores da ONG
+   - Apresentação dos quatro pilares de atuação:
+     * Assistência Jurídica
+     * Cursos de Idiomas
+     * Capacitação Profissional
+     * Apoio Psicossocial
+   - Indicadores de impacto (beneficiários atendidos, taxa de conclusão, inserção no mercado, satisfação)
+   - Histórias de transformação (depoimentos de beneficiários)
+   - Botões de ação rápida:
+     * "Conheça Nossos Projetos" - direciona para a aba Projetos
+     * "Seja um Voluntário" - direciona para a aba Contato
+
+2. Aba "Projetos"
+   - Detalhamento completo dos pilares de atuação
+   - Informações sobre Assistência Jurídica:
+     * Descrição dos serviços
+     * Metas até 2032
+     * Atividades oferecidas
+   - Informações sobre Cursos de Idiomas:
+     * Línguas oferecidas (português, inglês, espanhol, francês)
+     * Metas de matrículas e aprovação
+     * Metodologia de ensino
+   - Informações sobre Capacitação Profissional
+   - Informações sobre Apoio Psicossocial
+
+3. Aba "Sobre"
+   - História da ONG
+   - Missão e valores organizacionais
+   - Apresentação da equipe fundadora:
+     * Caio Santos - Diretor Executivo (caio@novohorizonteong.org.br)
+     * David Oliveira - Coordenador de Projetos (david@novohorizonteong.org.br)
+     * Bruna Mendes - Coordenadora Jurídica (bruna@novohorizonteong.org.br)
+   - Valores da organização:
+     * Solidariedade
+     * Justiça Social
+     * Respeito à Diversidade
+     * Transparência
+
+4. Aba "Transparência"
+   - Indicadores de impacto atualizados
+   - Métricas de desempenho:
+     * 92% de taxa de conclusão dos cursos
+     * 85% de refugiados com emprego formal
+     * 4.8/5 de satisfação dos participantes
+   - Metas alcançadas por período (2025-2026):
+     * Atendimentos jurídicos
+     * Matrículas em idiomas
+     * Formações profissionais
+     * Inserções no mercado de trabalho
+   - Documentos disponíveis para download:
+     * Relatório Anual
+     * Prestação de Contas
+     * Indicadores Trimestrais
+
+5. Aba "Contato"
+   - Formulário de contato com campos:
+     * Nome completo
+     * Email
+     * Telefone
+     * Assunto (dropdown com opções):
+       - Voluntariado
+       - Doação
+       - Agendamento de Atendimento
+       - Proposta de Parceria
+       - Outro
+     * Mensagem
+   - Informações de contato:
+     * Endereço: Av. Paulista, 1000 - São Paulo, SP
+     * Telefone: (11) 5555-1234
+     * Email: contato@novohorizonteong.org.br
+   - Horário de funcionamento
+   - Mapa de localização (Google Maps)
+   - Seção sobre voluntariado com áreas de atuação
+
+6. Aba "Converse com nossa IA"
+   - Chatbot inteligente para tirar dúvidas
+   - Atendimento automatizado 24/7
+   - Respostas baseadas nas informações do site e documentos da ONG
+
+Rodapé (presente em todas as páginas):
+   - Resumo da ONG
+   - Links para redes sociais (Facebook, Instagram, WhatsApp, YouTube)
+   - Informações de contato completas
+   - Horário de atendimento
+   - Copyright e CNPJ
+
+Como Usar o Site:
+
+Para se Voluntariar:
+1. Acesse a aba "Contato"
+2. Preencha o formulário
+3. Selecione "Voluntariado" no campo de assunto
+4. Descreva suas habilidades e disponibilidade
+5. Clique em "Enviar Mensagem"
+
+Para Agendar Atendimento:
+1. Acesse a aba "Contato"
+2. Preencha o formulário
+3. Selecione "Agendamento de Atendimento" no campo de assunto
+4. Descreva sua necessidade
+5. Clique em "Enviar Mensagem"
+Ou ligue diretamente para: (11) 5555-1234
+
+Para Fazer Doações:
+1. Acesse a aba "Contato"
+2. Preencha o formulário
+3. Selecione "Doação" no campo de assunto
+4. Clique em "Enviar Mensagem"
+
+Para Propor Parcerias:
+1. Acesse a aba "Contato"
+2. Preencha o formulário
+3. Selecione "Proposta de Parceria" no campo de assunto
+4. Descreva sua proposta
+5. Clique em "Enviar Mensagem"
+
+Para Tirar Dúvidas:
+1. Acesse a aba "Converse com nossa IA"
+2. Digite sua pergunta no chat
+3. A IA responderá com base nas informações da ONG
+
+Dicas de Navegação:
+- O menu de navegação está sempre visível no topo da página
+- O rodapé contém informações de contato rápido em todas as páginas
+- Os botões de ação são destacados em amarelo para fácil identificação
+- O site é responsivo e funciona em computadores, tablets e celulares
+- Para informações mais detalhadas, consulte a aba específica do assunto de interesse

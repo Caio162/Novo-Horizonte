@@ -1,0 +1,8 @@
+# Credenciais do Banco de Dados MySQL
+# ATENÇÃO: Você deve preencher estas informações com as credenciais do seu MySQL local.
+
+DB_HOST=localhost
+DB_USER=caio
+DB_PASSWORD=Jcwc9917.
+DB_DATABASE=novo_horizonte_db
+DB_PORT=3306

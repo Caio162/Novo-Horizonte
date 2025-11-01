@@ -1,0 +1,20 @@
+História da ONG Novo Horizonte
+
+A ONG Novo Horizonte foi fundada em 2025 por Caio Santos, David Oliveira e Bruna Mendes em resposta à crescente necessidade de apoio a refugiados e imigrantes que chegam a São Paulo em situação de vulnerabilidade.
+
+A organização nasceu da visão compartilhada de três profissionais dedicados: Caio Santos, especialista em políticas migratórias com formação em Direito Internacional pela USP e 10 anos de experiência; David Oliveira, Mestre em Desenvolvimento Social pela USP; e Bruna Mendes, advogada especializada em Direito Migratório.
+
+Missão:
+Promover a inclusão socioprofissional de refugiados e imigrantes através de um modelo integrado que combina assistência jurídica, capacitação linguística, formação profissional e apoio psicossocial.
+
+Visão:
+Atuar como uma ponte entre comunidades vulneráveis e oportunidades reais de recomeço, sempre com respeito à diversidade cultural e aos direitos humanos fundamentais.
+
+A iniciativa combina atendimento presencial em um núcleo-piloto em São Paulo com uma plataforma web responsiva para cadastro, cursos, agendamentos e monitoramento de indicadores.
+
+Período piloto: 2025–2032
+Localização: Av. Paulista, 1000 - São Paulo, SP
+Tecnologia: HTML, CSS, JavaScript (frontend); MySQL (backend)
+Objetivo: integração jurídica, linguística, técnica e psicossocial
+
+Desde sua fundação, a ONG tem trabalhado para transformar vidas e criar novos horizontes para milhares de pessoas em situação de vulnerabilidade.

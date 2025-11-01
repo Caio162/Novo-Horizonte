@@ -1,0 +1,53 @@
+Indicadores de Impacto da ONG Novo Horizonte
+
+A ONG Novo Horizonte monitora rigorosamente seus indicadores de impacto para garantir a eficácia dos programas e a transparência na prestação de contas.
+
+Indicadores Principais (Projeção 2025-2032):
+
+1. Beneficiários Atendidos:
+   - Meta: 6.200 pessoas atendidas
+   - Distribuição por modalidade:
+     * Assistência Jurídica: 1.500 refugiados
+     * Cursos de Idiomas: 4.000 matrículas
+     * Capacitação Profissional: 5.000 alunos
+     * Apoio Psicossocial: 3.000 sessões individuais + 200 grupos
+
+2. Taxa de Conclusão de Cursos:
+   - Meta: ≥80%
+   - Resultado atual: 92% (formações concluídas)
+   - Indicador de qualidade e engajamento dos participantes
+
+3. Inserção no Mercado de Trabalho:
+   - Meta piloto: 900 refugiados inseridos formalmente
+   - Resultado atual: 85% dos formados conseguem emprego formal
+   - Acompanhamento de colocação profissional pós-formação
+
+4. Satisfação dos Participantes:
+   - Meta: 4,8/5,0
+   - Resultado atual: 4.8/5 (avaliação média)
+   - Medido através de questionários após cada módulo
+
+Resultados Alcançados (2025-2026):
+
+- Atendimentos Jurídicos: 185 (Meta: 200) - 92,5%
+- Matrículas em Idiomas: 520 (Meta: 500) - 104%
+- Formações Profissionais: 290 (Meta: 300) - 96,7%
+- Inserções no Mercado: 85 (Meta: 100) - 85%
+
+Metodologia de Monitoramento:
+
+- Quantitativa: métricas extraídas do banco de dados MySQL (cadastros, taxas de conclusão, empregabilidade)
+- Qualitativa: entrevistas semiestruturadas, grupos focais e observação participante
+- Instrumentos:
+  * Questionários após cada módulo
+  * Surveys online
+  * Logs de uso da plataforma (tempo de acesso, módulos completados)
+  * Entrevistas e análises trimestrais
+- Relatórios trimestrais publicados na seção de Transparência do site
+
+Documentos Disponíveis:
+- Relatório Anual 2025
+- Prestação de Contas
+- Indicadores Trimestrais
+
+Todos os documentos podem ser acessados na aba "Transparência" do site da ONG.

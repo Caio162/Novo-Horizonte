@@ -1,0 +1,8 @@
+Plano de Ação (sumário)
+
+1. Mapeamento de demanda e parcerias locais.
+2. Desenvolvimento e teste da plataforma web responsiva.
+3. Formação de equipe multidisciplinar (jurídico, educacional, psicossocial, TI).
+4. Lançamento do núcleo-piloto em São Paulo.
+5. Monitoramento trimestral de indicadores e iteração do projeto.
+6. Expansão gradual para filiais regionais (com base em resultados).

@@ -1,0 +1,92 @@
+Projetos e Pilares de Atuação da ONG Novo Horizonte
+
+A ONG Novo Horizonte atua em quatro pilares fundamentais para promover a inclusão socioprofissional de refugiados e imigrantes:
+
+1) ASSISTÊNCIA JURÍDICA
+
+Descrição:
+Orientamos refugiados e imigrantes na regularização migratória, obtenção de documentação e acesso a direitos fundamentais.
+
+Metas até 2032:
+- Atender 1.500 refugiados
+- Reduzir o tempo médio de espera por documentos em 50%
+- Estabelecer parcerias com 20 escritórios de advocacia voluntários
+
+Atividades:
+- Atendimentos individuais com advogados especializados
+- Workshops sobre direitos do imigrante
+- Acompanhamento de processos documentais
+- Parcerias com defensoria pública
+- Clínicas jurídicas
+
+Coordenadora: Bruna Mendes (bruna@novohorizonteong.org.br)
+
+2) CURSOS DE IDIOMAS
+
+Descrição:
+Ensino de português, inglês, espanhol e francês para integração social e profissional, com metodologia adaptada às necessidades de imigrantes e refugiados.
+
+Metas até 2032:
+- 4.000 matrículas
+- 80% de taxa de aprovação nos módulos
+- Desenvolver material didático próprio (digital e presencial)
+
+Atividades:
+- Aulas presenciais e online
+- Turmas por nível de conhecimento
+- Conversação com voluntários nativos
+- Preparação para certificações internacionais
+- Módulos digitais e atividades presenciais
+
+3) CAPACITAÇÃO PROFISSIONAL
+
+Descrição:
+Formação técnica em parceria com Microsoft 365 Skills & Jobs, oferecendo habilidades digitais e técnicas alinhadas à demanda do mercado de trabalho.
+
+Metas até 2032:
+- 5.000 alunos formados
+- 1.000 certificações Microsoft
+- Laboratórios de informática equipados
+
+Atividades:
+- Cursos de informática básica
+- Habilidades digitais (Microsoft 365)
+- Competências profissionais alinhadas à demanda local
+- Oficinas práticas: elaboração de currículo, simulação de entrevistas
+- Empreendedorismo
+- Oficinas que gerem renda (culinária, costura, etc.)
+
+4) APOIO PSICOSSOCIAL
+
+Descrição:
+Atendimento individual e em grupo para superação de traumas, promovendo saúde mental e bem-estar emocional.
+
+Metas até 2032:
+- 3.000 sessões individuais
+- 200 grupos terapêuticos
+- Atendimento por videoconferência disponível
+
+Atividades:
+- Atendimento psicológico individual
+- Grupos terapêuticos
+- Atendimento presencial e por videoconferência
+- Apoio na superação de traumas relacionados à migração forçada
+
+5) PLATAFORMA WEB
+
+Descrição:
+Sistema integrado para gestão de usuários, cursos, agendamentos e geração de indicadores.
+
+Funcionalidades:
+- Cadastro de beneficiários
+- Agendamento de atendimentos
+- Acesso a cursos online
+- Monitoramento de indicadores de impacto
+- Geração de relatórios trimestrais
+- Chatbot com IA para tirar dúvidas
+
+Impacto Esperado (2025-2032):
+- 6.200 beneficiários atendidos
+- 80% de taxa de conclusão dos cursos
+- 900 refugiados inseridos no mercado de trabalho
+- 4.8/5 de satisfação dos participantes

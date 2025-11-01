@@ -1,0 +1,79 @@
+.banner {
+  background:linear-gradient(rgba(0, 0, 0, 0.7), rgba(61, 61, 61, 0.7)), url('../img/Banner/Banner 03.jpeg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.banner p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.projeto-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.projeto-header i {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+.projeto-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.projeto-img img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.projeto-info ul {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.projeto-info li {
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.projeto-info li:before {
+  content: "•";
+  color: var(--primary);
+  font-size: 1.5rem;
+  position: absolute;
+  left: 0;
+  top: -5px;
+}
+
+@media (min-width: 768px) {
+  .projeto-content {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  #idiomas .projeto-content {
+    direction: rtl;
+  }
+  
+  #idiomas .projeto-info {
+    direction: ltr;
+  }
+}
