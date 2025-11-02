@@ -11,7 +11,7 @@ source venv/bin/activate
 
 2. Instalar as Dependências
 
-Com o ambiente virtual ativado, instale as bibliotecas necessárias listadas no 'requirements.txt':
+Com o ambiente virtual ativado, instale as bibliotecas necessárias listadas no "requirements.txt":
 
 pip install -r requirements.txt
 
@@ -22,9 +22,9 @@ Com o ambiente virtual ativado e as dependências instaladas, inicie o servidor 
 
 ./start.sh
 
-(Se o comando acima nã ofuncionar, tente 'python3 app_isolated.py')
+(Se o comando acima nã ofuncionar, tente "python3 app_isolated.py")
 
 
 4. PARAR O SERVIDOR
 
-Para parar o servidor, volte ao terminal onde ele está rodando e pressione 'Ctrl + C'.
+Para parar o servidor, volte ao terminal onde ele está rodando e pressione "Ctrl + C".
